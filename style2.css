@@ -1,0 +1,160 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.hero{
+    position:relative;
+    height:100vh;
+    background:linear-gradient(#555,#111);
+    overflow:hidden;
+}
+
+.sun{
+    width:700px;
+    height:700px;
+    background:#ffe92f;
+    border-radius:50%;
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    top:20px;
+}
+
+.water{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    height:120px;
+    background:#3aa0d8;
+}
+
+.content{
+    position:absolute;
+    top:150px;
+    left:50%;
+    transform:translateX(-50%);
+    text-align:center;
+    z-index:2;
+}
+
+.content h1{
+    font-size:70px;
+    color:#2d9ae8;
+}
+
+.btn{
+    margin: 100px;
+    background-color: navy;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn:hover{
+    background-color: red;   
+    color: white;
+}
+.van{
+    position:absolute;
+    width:350px;
+    bottom:40px;
+    left:50%;
+    transform:translateX(-50%);
+    z-index:3;
+}
+
+.cloud{
+    width:150px;
+    position:absolute;
+    z-index:2;
+}
+
+.cloud1{
+    size:500px;
+    top:100px;
+    left:80px;
+    margin-top:30px;
+    margin-bottom:200px;
+    margin-left: 200px;
+    animation: cloudMove 3s ease-out forwards;
+}
+
+.cloud2{
+    top:80px;
+    left:80px;
+    margin-top:200px;
+}
+
+.cloud3{
+    top:100px;
+    right:80px;
+    margin-right:200px;
+    margin-top:30px;
+    margin-bottom:200px;
+}
+
+.cloud4{
+    top:80px;
+    right:80px;
+    margin-top:200px;
+    animation: cloudMove2 3s ease-out forwards;
+}
+
+.navbar{
+    width:100%;
+    height:80px;
+    background:black;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 70px;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+}
+
+.logo{
+    color:white;
+    font-size:32px;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    list-style:none;
+    gap:40px;
+}
+
+.menu li a{
+    color:white;
+    text-decoration:none;
+    font-size:22px;
+}
+
+.menu li a:hover{
+    color:#ffd54f;
+}
+.van{
+    position: absolute;
+    bottom: -20px;   
+    left: 50%;
+    transform: translateX(-50%);
+    width: 500px;
+    height: 500px;
+    z-index: 5;
+}
+.tree{
+    position: absolute;
+    bottom: 60px;
+    left:30%;
+    transform: translateX(-50%);
+    width: 500px;
+    height: 500px;
+    z-index: 5;
+
+}
